@@ -11,8 +11,8 @@ info() { printf '[desktop] %s\n' "$*"; }
 command -v sudo >/dev/null 2>&1 || die "sudo is required."
 command -v apt-get >/dev/null 2>&1 || die "APT is required."
 . /etc/os-release
-case "${ID:-}:${VERSION_ID:-}:${VERSION_CODENAME:-}" in
-  debian:13:trixie|devuan:6:excalibur) ;;
+case "${ID:-}:${VERSION_CODENAME:-}" in
+  debian:trixie|devuan:excalibur) ;;
   *) die "Expected Debian 13/trixie or Devuan 6/excalibur; found ${PRETTY_NAME:-unknown}." ;;
 esac
 

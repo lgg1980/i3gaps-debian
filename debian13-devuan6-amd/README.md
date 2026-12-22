@@ -1,6 +1,6 @@
 # i3 desktop refresh — Debian 13 / Devuan 6 / AMD
 
-Modernization of the personal branch for Debian 13 (trixie) and Devuan 6 (excalibur), AMD Ryzen/Radeon, X11 and upstream i3.
+Modernization of the personal branch for Debian 13 (trixie) and Devuan 6 (excalibur), AMD Ryzen/Radeon, Xorg X11 and upstream i3. This version still uses Xorg; it is not an X11Libre port.
 
 **Not tested.** This is a source-level adaptation only. No installer, shellcheck, package-resolution, graphical-session, Steam, Vulkan, MangoHud or GameMode tests have been run.
 
@@ -24,7 +24,7 @@ Run scripts as a normal desktop user; sudo is used for system package operations
 - Removed pinned, obsolete Nerd Fonts download script and old Neofetch/youtube-dl-era bundle.
 - Removed TeamViewer entirely.
 - Separated gaming into its own optional installer.
-- Uses Mesa OpenGL/Vulkan and optional AMD firmware/microcode packages.
+- Uses Mesa OpenGL/Vulkan and optional AMD firmware/microcode packages. The X server is Xorg, inherited from the source project's X11 design; X11Libre integration remains a separate future task.
 - Uses xfce4-appfinder as a conventional categorized application finder. Rofi is not installed or used as the app menu.
 - Existing ~/.config/i3 is backed up before replacement.
 

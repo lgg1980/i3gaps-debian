@@ -6,8 +6,8 @@ die() { printf '[gaming] ERROR: %s\n' "$*" >&2; exit 1; }
 [[ "$EUID" -ne 0 ]] || die "Run as a normal user, not root."
 command -v sudo >/dev/null 2>&1 || die "sudo is required."
 . /etc/os-release
-case "${ID:-}:${VERSION_ID:-}:${VERSION_CODENAME:-}" in
-  debian:13:trixie|devuan:6:excalibur) ;;
+case "${ID:-}:${VERSION_CODENAME:-}" in
+  debian:trixie|devuan:excalibur) ;;
   *) die "Expected Debian 13/trixie or Devuan 6/excalibur." ;;
 esac
 

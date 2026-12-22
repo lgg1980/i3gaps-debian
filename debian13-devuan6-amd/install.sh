@@ -24,10 +24,11 @@ BASE_PACKAGES=(
   i3-wm i3status i3lock dmenu
   lightdm lightdm-gtk-greeter
   xfce4-appfinder
-  kitty nemo mousepad
+  kitty nemo mousepad firefox-esr
   feh picom dunst libnotify-bin flameshot
   network-manager-gnome policykit-1-gnome
   pulseaudio pavucontrol alsa-utils volumeicon-alsa playerctl
+  bluez blueman
   lxappearance xclip gvfs-backends
   dialog mtools dosfstools htop
   fonts-font-awesome fonts-powerline fonts-liberation2 fonts-terminus fonts-cascadia-code
